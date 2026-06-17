@@ -46,7 +46,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${spectral.variable} ${inter.variable} h-full`}>
-      <body className="min-h-full bg-bg text-ink">
+      <body className="min-h-full w-screen overflow-x-hidden bg-bg text-ink">
         <SiteHeader />
         <main>{children}</main>
       </body>
