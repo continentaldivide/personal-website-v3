@@ -27,7 +27,7 @@ export const garden: GardenEntry[] = [
     year: "2022",
     added: "2023-03-02",
     tags: ["philosophy", "humor"],
-    note: "When I discovered this site, I was new enough to software development that a lot of the advice/wisdom I was discovering was still a little too abstract for me (e.g., Sandi Metz's 'Duplication is cheaper than the wrong abstraction': https://sandimetz.com/blog/2016/1/20/the-wrong-abstraction). I think one of the brilliant elements of Carson Gross's pearls of wisdom -- aside from the extremely funny presentation -- is that the caveman motif requires the advice to be pared down to an atomic level that any dev can digest. I didn't need to have worked on complex software or even been in the situations Grug describes for these ideas to make sense to me.",
+    note: "When I discovered this page, I was new enough to software development that a lot of the advice/wisdom I was discovering was still a little too abstract for me (e.g., Sandi Metz's 'Duplication is cheaper than the wrong abstraction': https://sandimetz.com/blog/2016/1/20/the-wrong-abstraction). I think one of the brilliant elements of Carson Gross's pearls of wisdom -- aside from the extremely funny presentation -- is that the caveman motif requires the advice to be pared down to an atomic level that any dev can digest. I didn't need to have worked on complex software or even been in the situations Grug describes for these ideas to make sense to me.",
   },
   {
     id: "things-you-should-never-do",

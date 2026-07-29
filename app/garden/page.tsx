@@ -51,18 +51,17 @@ export default function GardenPage() {
                   Filed {g.added} · From {g.year}
                 </Label>
                 <h3 className="m-0 mb-1.5 mt-2.5 font-serif text-[25px] font-medium leading-[1.18] text-ink">
-                  {g.title}
-                </h3>
-                <div className="font-serif text-[15px] italic text-muted">
-                  {g.author} ·{" "}
                   <Link
                     href={g.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-accent transition-colors hover:underline"
+                    className="text-accent underline decoration-accent/40 decoration-1 underline-offset-4 transition-colors hover:decoration-accent"
                   >
-                    {g.source}
+                    {g.title}
                   </Link>
+                </h3>
+                <div className="font-serif text-[15px] italic text-muted">
+                  {g.author} · {g.source}
                 </div>
                 <div className="mt-4">
                   <Tags tags={g.tags} />
