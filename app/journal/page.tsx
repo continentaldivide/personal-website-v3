@@ -14,7 +14,7 @@ export default function JournalPage() {
 
   return (
     <Container className="py-10">
-      <PageTitle sub="subtitle NYI">stuff I wrote</PageTitle>
+      <PageTitle>stuff I wrote</PageTitle>
       {posts.map((p) => (
         <article
           key={p.slug}

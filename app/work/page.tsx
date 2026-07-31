@@ -6,7 +6,7 @@ import { projects, type ProjectLinks } from "@/content/projects";
 
 export const metadata: Metadata = {
   title: "Work",
-  description: "Projects I've made.",
+  description: "stuff I made",
 };
 
 function ProjectLinkRow({ links }: { links?: ProjectLinks }) {

@@ -30,7 +30,7 @@ export default function GardenPage() {
 
   return (
     <Container className="py-10">
-      <PageTitle sub="subtitle NYI">stuff I read</PageTitle>
+      <PageTitle sub="">stuff I read</PageTitle>
 
       {groups.map((group) => (
         <div key={group.year}>
