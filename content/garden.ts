@@ -13,7 +13,7 @@ export interface GardenEntry {
   year: string;
   /** Date filed, YYYY-MM-DD. Drives year grouping and ordering. */
   added: string;
-  tags: string[];
+  tags?: string[];
   note: string;
 }
 
@@ -38,7 +38,7 @@ export const garden: GardenEntry[] = [
     year: "2000",
     added: "2023-06-12",
     tags: ["software"],
-    note: "NYI",
+    note: "Coming soon.",
   },
   {
     id: "home-cooked-app",
@@ -72,6 +72,6 @@ export const garden: GardenEntry[] = [
     year: "2016",
     added: "2018-11-15",
     tags: ["software", "NPM", "dependencies"],
-    note: "NYI",
+    note: "Coming soon.",
   },
 ];

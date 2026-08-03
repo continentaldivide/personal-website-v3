@@ -2,11 +2,7 @@
 
 import type { MouseEvent } from "react";
 
-// Renders the contact email without ever shipping the address as a contiguous
-// string. The mailto: target is assembled only on click, so it's absent from
-// the server-rendered HTML; the visible label is split across separate text
-// nodes so the raw HTML doesn't contain a regex-matchable address either.
-// Trade-off: the link does nothing with JavaScript disabled.
+// Renders the contact email without it being HTML-scrapable. The address is assembled client-side on interaction.
 export function EmailLink({
   user,
   domain,

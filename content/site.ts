@@ -8,9 +8,6 @@ export type ContactLink =
       accent?: ContactAccent;
     }
   | {
-      /** Email is stored in pieces so the address never appears as a
-       * contiguous string in the source or rendered HTML — it's assembled
-       * client-side on interaction. See components/email-link.tsx. */
       kind: "email";
       user: string;
       domain: string;
@@ -20,21 +17,19 @@ export type ContactLink =
 export const site = {
   name: "Andrew Smith",
   role: "Software developer",
-  // Used for absolute URLs in metadata / RSS / sitemap. Swap to your domain.
   url: "https://andrewsmith.org",
 
-  // About page hero. The emphasised word is rendered italic + accent.
   hero: {
-    before: "Hero ",
-    emphasis: "statement",
-    after: ".",
+    before: "A junior dev who sweats the ",
+    emphasis: "small",
+    after: " stuff.",
   },
 
-  bio: "Bio NYI",
+  bio: "Frontend developer with a focus on React, Next.js and TypeScript. Can never resist popping the hood to see how the thing works. Excited to build the next cool thing, and to learn from the people who built the last one.",
 
   // Short description for metadata / social cards.
   blurb:
-    "Frontend-focused software developer working with React, Next.js and TypeScript.",
+    "Frontend-focused software developer with a focus on React, Next.js and TypeScript.",
 
   // Contact links row on the About page.
   contacts: [

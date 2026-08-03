@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Container } from "@/components/container";
-import { PageTitle, Tags } from "@/components/ui";
+import { PageTitle } from "@/components/ui";
 import { getAllPosts } from "@/lib/journal";
 
 export const metadata: Metadata = {
@@ -32,10 +32,9 @@ export default function JournalPage() {
                 {p.title}
               </Link>
             </h2>
-            <p className="m-0 mb-2.5 max-w-[720px] font-serif text-[15px] leading-[1.5] text-muted">
+            <p className="m-0 max-w-[720px] font-serif text-[15px] leading-[1.5] text-muted">
               {p.excerpt}
             </p>
-            <Tags tags={p.tags} />
           </div>
         </article>
       ))}

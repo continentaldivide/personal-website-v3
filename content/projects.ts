@@ -4,7 +4,7 @@ export interface ProjectLinks {
   /** Source repository URL (opens in a new tab). */
   github?: string;
   /** Links to a Journal post by slug. */
-  journal?: { slug: string; title: string };
+  journal?: { slug: string };
 }
 
 export interface Project {
@@ -32,10 +32,9 @@ export const projects: Project[] = [
       github: "https://github.com/continentaldivide/remix-checklist",
       journal: {
         slug: "remix-checklist-postmortem",
-        title: "Thoughts on Remix Checklist",
       },
     },
-    summary: "Description NYI",
+    summary: "Description coming soon.",
   },
   {
     id: "destiny-status",
@@ -54,8 +53,11 @@ export const projects: Project[] = [
     links: {
       live: "https://destinystatus.net",
       github: "https://github.com/continentaldivide/destiny-status",
+      journal: {
+        slug: "destiny-status-postmortem",
+      },
     },
-    summary: "Description NYI",
+    summary: "Description coming soon.",
   },
   {
     id: "sobet",
@@ -63,13 +65,12 @@ export const projects: Project[] = [
     tagline: "Internship · Laravel unit testing suite.",
     year: "2024",
     status: "Internal",
-    stack: ["Playwright", "TypeScript", "CI"],
+    stack: ["PHP", "PHPUnit", "Laravel", "MySQL"],
     links: {
       journal: {
         slug: "sobet-postmortem",
-        title: "Twelve weeks as a testing intern",
       },
     },
-    summary: "Description NYI",
+    summary: "Description coming soon.",
   },
 ];

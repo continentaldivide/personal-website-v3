@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Container } from "@/components/container";
-import { Label, PageTitle, Tags } from "@/components/ui";
+import { Label, PageTitle } from "@/components/ui";
 import { garden, type GardenEntry } from "@/content/garden";
 
 export const metadata: Metadata = {
@@ -38,17 +38,17 @@ export default function GardenPage() {
             <div className="font-serif text-[18px] italic text-teal">
               {group.year}
             </div>
-            <div className="h-px flex-1 bg-rule" />
+            <div className="h-px flex-1 bg-teal/30" />
           </div>
 
           {group.entries.map((g) => (
             <div
               key={g.id}
-              className="grid items-start gap-8 border-b border-rule py-[34px] md:grid-cols-[1fr_1.3fr] md:gap-11"
+              className="grid items-start gap-8 border-b border-rule py-[34px] last:border-b-0 md:grid-cols-[1fr_1.3fr] md:gap-11"
             >
               <div className="pt-1.5">
                 <Label className="text-muted">
-                  Filed {g.added} · From {g.year}
+                  Found {g.added} · From {g.year}
                 </Label>
                 <h3 className="m-0 mb-1.5 mt-2.5 font-serif text-[25px] font-medium leading-[1.18] text-ink">
                   <Link
@@ -62,9 +62,6 @@ export default function GardenPage() {
                 </h3>
                 <div className="font-serif text-[15px] italic text-muted">
                   {g.author} · {g.source}
-                </div>
-                <div className="mt-4">
-                  <Tags tags={g.tags} />
                 </div>
               </div>
 

@@ -40,23 +40,6 @@ export function PageTitle({
   );
 }
 
-// Hashtag-style tags used on Journal and Garden rows.
-export function Tags({ tags }: { tags: string[] }) {
-  if (tags.length === 0) return null;
-  return (
-    <div className="flex flex-wrap gap-3">
-      {[...new Set(tags)].map((t) => (
-        <span
-          key={t}
-          className="font-sans text-[10.5px] uppercase tracking-[0.06em] text-muted"
-        >
-          #{t}
-        </span>
-      ))}
-    </div>
-  );
-}
-
 // Pill chips used for a project's tech stack on the Work page.
 export function StackChips({ stack }: { stack: string[] }) {
   return (
