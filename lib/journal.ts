@@ -17,7 +17,7 @@ export interface PostMeta {
   /** Human label, e.g. "Mar 18, 2026". */
   dateLabel: string;
   tags: string[];
-  excerpt: string;
+  description: string;
 }
 
 function formatDate(date: string): string {
@@ -39,7 +39,7 @@ function readPost(slug: string): PostMeta {
     date: String(data.date ?? ""),
     dateLabel: data.date ? formatDate(String(data.date)) : "",
     tags: Array.isArray(data.tags) ? data.tags.map(String) : [],
-    excerpt: String(data.excerpt ?? ""),
+    description: String(data.description ?? ""),
   };
 }
 

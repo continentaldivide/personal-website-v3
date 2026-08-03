@@ -33,7 +33,7 @@ export default function JournalPage() {
               </Link>
             </h2>
             <p className="m-0 max-w-[720px] font-serif text-[15px] leading-[1.5] text-muted">
-              {p.excerpt}
+              {p.description}
             </p>
           </div>
         </article>

@@ -21,10 +21,10 @@ export async function generateMetadata({
   if (!post) return {};
   return {
     title: post.title,
-    description: post.excerpt,
+    description: post.description,
     openGraph: {
       title: post.title,
-      description: post.excerpt,
+      description: post.description,
       type: "article",
       publishedTime: post.date,
     },

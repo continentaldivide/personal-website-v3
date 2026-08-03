@@ -28,7 +28,7 @@ export function GET() {
       <link>${url}</link>
       <guid isPermaLink="true">${url}</guid>
       <pubDate>${new Date(`${p.date}T00:00:00Z`).toUTCString()}</pubDate>
-      <description>${escapeXml(p.excerpt)}</description>
+      <description>${escapeXml(p.description)}</description>
     </item>`;
     })
     .join("\n");
