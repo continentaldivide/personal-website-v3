@@ -4,18 +4,16 @@ import { getAllPosts } from "@/lib/journal";
 // Minimal RSS 2.0 feed for the Journal. Static — regenerated at build time.
 export const dynamic = "force-static";
 
+const XML_ESCAPES: Record<string, string> = {
+  "<": "&lt;",
+  ">": "&gt;",
+  "&": "&amp;",
+  "'": "&apos;",
+  '"': "&quot;",
+};
+
 function escapeXml(s: string): string {
-  return s.replace(/[<>&'"]/g, (c) =>
-    c === "<"
-      ? "&lt;"
-      : c === ">"
-        ? "&gt;"
-        : c === "&"
-          ? "&amp;"
-          : c === "'"
-            ? "&apos;"
-            : "&quot;",
-  );
+  return s.replace(/[<>&'"]/g, (c) => XML_ESCAPES[c]);
 }
 
 export function GET() {
