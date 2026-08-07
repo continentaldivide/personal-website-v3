@@ -1,0 +1,5 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Conservative: Spectral SemiBold "A" (the site display serif) in ink on the dark ground. -->
+  <rect x="1" y="1" width="62" height="62" rx="13" fill="#0f1318" stroke="#232b35" stroke-width="2"/>
+  <path fill="#e3e7ec" d="M10.5 52V51.04L14.23 48.99L29.8 12H34.02L49.41 48.93L53.5 51.04V52H36.18V51.04L41.41 48.93L37.14 38.47H22.77L18.5 48.93L23.49 51.04V52ZM24.09 35.16H35.76L29.92 20.84Z"/>
+</svg>
