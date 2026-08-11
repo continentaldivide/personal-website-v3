@@ -9,7 +9,13 @@ export const metadata: Metadata = {
   description: "stuff I made",
 };
 
-function ProjectLinkRow({ links }: { links?: ProjectLinks }) {
+function ProjectLinkRow({
+  project,
+  links,
+}: {
+  project: string;
+  links?: ProjectLinks;
+}) {
   if (!links) return null;
   return (
     <div className="mt-[18px] flex flex-wrap items-center gap-[22px] font-serif text-[16px]">
@@ -19,6 +25,9 @@ function ProjectLinkRow({ links }: { links?: ProjectLinks }) {
           target="_blank"
           rel="noopener noreferrer"
           className="border-b border-teal pb-0.5 text-teal"
+          data-umami-event="Project link"
+          data-umami-event-type="live"
+          data-umami-event-project={project}
         >
           Visit live ↗
         </Link>
@@ -29,6 +38,9 @@ function ProjectLinkRow({ links }: { links?: ProjectLinks }) {
           target="_blank"
           rel="noopener noreferrer"
           className="border-b border-rule pb-0.5 text-ink transition-colors hover:border-ink"
+          data-umami-event="Project link"
+          data-umami-event-type="source"
+          data-umami-event-project={project}
         >
           View source ↗
         </Link>
@@ -37,6 +49,9 @@ function ProjectLinkRow({ links }: { links?: ProjectLinks }) {
         <Link
           href={`/journal/${links.journal.slug}`}
           className="border-b border-rule pb-0.5 text-accent transition-colors hover:border-accent"
+          data-umami-event="Project link"
+          data-umami-event-type="journal"
+          data-umami-event-project={project}
         >
           Read the build notes →
         </Link>
@@ -70,7 +85,7 @@ export default function WorkPage() {
               {p.summary}
             </p>
             <StackChips stack={p.stack} />
-            <ProjectLinkRow links={p.links} />
+            <ProjectLinkRow project={p.id} links={p.links} />
           </div>
         </div>
       ))}

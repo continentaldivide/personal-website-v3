@@ -54,6 +54,8 @@ export default function AboutPage() {
                   ? { target: "_blank", rel: "noopener noreferrer" }
                   : {})}
                 className={className}
+                data-umami-event="Contact click"
+                data-umami-event-label={c.label}
               >
                 {c.label}
               </Link>
