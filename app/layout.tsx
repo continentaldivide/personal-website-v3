@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter, Spectral } from "next/font/google";
 import { site } from "@/content/site";
 import { SiteHeader } from "@/components/site-header";
+import { Analytics } from "@/components/analytics";
 import "./globals.css";
 
 // Display serif — used for hero, titles, project/post names, body prose.
@@ -49,6 +50,7 @@ export default function RootLayout({
       <body className="min-h-full w-screen overflow-x-hidden bg-bg text-ink">
         <SiteHeader />
         <main>{children}</main>
+        <Analytics />
       </body>
     </html>
   );
