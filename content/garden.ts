@@ -85,4 +85,15 @@ export const garden: GardenEntry[] = [
     tags: ["fediverse", "AT protocol"],
     note: "I hadn't thought much about how the fediverse works until stumbling across this post. Dan has an incredible gift for explaining each design choice of a complex system in a step-by-step way. Centering files as the source of truth that federated apps respond to like software helped me understand the AT protocol and the fediverse in a way that I hadn't before.",
   },
+  {
+    id: "maximizing-success-in-engineering-interviews",
+    title: "Maximizing Success in Engineering Interviews",
+    author: "Lauren Tan",
+    source: "no.lol",
+    href: "https://www.no.lol/2019-03-25-maximizing-success-in-engineering-interviews/",
+    year: "2019",
+    added: "2025-02-24",
+    tags: ["interviews", "career"],
+    note: "Engineering interviews are intimidating and stressful. Lauren's advice in this post is some of the most practical and actionable I've seen. A must-read for engineers at any stage of their career.",
+  },
 ];
