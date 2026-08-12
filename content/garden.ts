@@ -49,7 +49,7 @@ export const garden: GardenEntry[] = [
     year: "2020",
     added: "2024-10-22",
     tags: ["software"],
-    note: "By the time I found this one, I had spent a fair amount of time chewing on whether programmers 'should' engage in programming as a free-time hobby -- but I had never considered the place software in the domestic sphere as a gift of service to one's family or community. This was a huge revelation!",
+    note: "By the time I found this one, I had spent a fair amount of time chewing on whether programmers 'should' engage in programming as a free-time hobby -- but I had never considered the place of software in the domestic sphere as a gift of service to one's family or community. This was a huge revelation!",
   },
   {
     id: "meeting-people",
@@ -73,5 +73,16 @@ export const garden: GardenEntry[] = [
     added: "2018-11-15",
     tags: ["software", "NPM", "dependencies"],
     note: "Coming soon.",
+  },
+  {
+    id: "a-social-filesystem",
+    title: "A Social Filesystem",
+    author: "Dan Abramov",
+    source: "overreacted.io",
+    href: "https://overreacted.io/a-social-filesystem/",
+    year: "2026",
+    added: "2026-08-12",
+    tags: ["fediverse", "AT protocol"],
+    note: "I hadn't thought much about how the fediverse works until stumbling across this post. Dan has an incredible gift for explaining each design choice of a complex system in a step-by-step way. Centering files as the source of truth that federated apps respond to like software helped me understand the AT protocol and the fediverse in a way that I hadn't before.",
   },
 ];
